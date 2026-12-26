@@ -1,6 +1,6 @@
 # Native Skills Pack — Programming, Design, Photo, Video, Motion, Networking
 
-A curated pack of **20 original native agent skills**, written from scratch for this
+A curated pack of **21 original native agent skills**, written from scratch for this
 pack. Topics were selected by auditing the community catalog
 [awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills)
 (907 original skills, MIT) plus a local collection of design/motion/photo/video and
@@ -34,6 +34,7 @@ where the source material had none.
 | `thumbnail_title_packaging` | Video / Design | Package video thumbnail and title as one unit: three-element composition, no verbatim repeat, 120px mobile readability, honest curiosity and approval-gated A/B swaps judged on CTR and watch time. | [thumbnail-maker](https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/thumbnail-maker) |
 | `video_editorial_craft` | Video / Motion | Edit video with editorial judgment: hook first, radio edit, pacing as retention, J/L cuts, loudness, color correct-then-grade, product-motion rules and fresh-eyes export review. | [video-editor](https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/video-editor) |
 | `gsc_performance_report_generic` | Design / Content | Produce evidence-based Search Console reports: exact periods, cannibalisation, indexation, Core Web Vitals field data and prioritised actions without invented volume or unapproved changes. | [gsc-performance-report](https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/gsc-performance-report) |
+| `open_seo_research_workflows` | Design / Content | Run evidence-based SEO research workflows — keyword research and clustering, competitor and backlink analysis, site audits, rank tracking and AI-visibility checks — with sourced data, cost awareness and no invented volume. | [OpenSEO](https://github.com/every-app/open-seo) (MIT, Copyright (c) 2026 Ben Senescu) |
 | `scheduled_approval_gate_generic` | Programming / Automation | Run scheduled agent work behind approval gates: one-time vs recurring authorisation, dry-run previews, idempotency locks, quiet hours and a full audit report; never auto-publish, pay, delete or post. | [scheduled-approval-gate](https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/scheduled-approval-gate) |
 
 ## Install
@@ -82,6 +83,7 @@ Private/project-specific references found during the audit were excluded from th
 | remotion-skills | Video / motion | https://github.com/remotion-dev/skills | No clear license in local copy; Remotion has its own licensing | Catalog only — verify Remotion license before any redistribution/commercial use |
 | ui-ux-pro-max | Web design | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | MIT (Copyright (c) 2024 Next Level Builder) | Catalog — redistribution allowed by MIT with copyright/permission notice included; install from original source |
 | 3dviz-pro-max | 3D / motion / design | https://github.com/viettranx/3dviz-pro-max | MIT (Copyright (c) 2026 Viettranx) | Catalog — redistribution allowed by MIT with copyright/permission notice included; install from original source |
+| open-seo (OpenSEO) | SEO app / MCP / agent skills | https://github.com/every-app/open-seo | MIT (Copyright (c) 2026 Ben Senescu) | Catalog — full app with executable code, MCP server and bundled skills; not copied into this pack. Install/self-host only from original source; needs a DataForSEO API key (pay-as-you-go) or hosted plan. Native `open_seo_research_workflows` above covers the workflow method without the app |
 | unslop | Design / content | https://heydamir.design/unslop | CC-BY-4.0 | Catalog only — attribution required if redistributed |
 | video-shotcraft | Video / motion | https://github.com/Vincentwei1021/video-shotcraft | Apache-2.0 | Catalog only — get from original source with LICENSE/NOTICE |
 
@@ -94,7 +96,9 @@ Private/project-specific references found during the audit were excluded from th
   Copyright (c) 2026 Awesome Muse Skills contributors, MIT License. Each native
   skill above links its original source skill(s). No text was copied; adaptations
   (Persian RTL, commerce never-cache rules, per-site proxy decisions, approval gates)
-  are this pack's own.
+  are this pack's own. `open_seo_research_workflows` topic inspiration: OpenSEO
+  (https://github.com/every-app/open-seo), Copyright (c) 2026 Ben Senescu, MIT License;
+  no text or code copied.
 - Catalog entries keep their own licenses as listed; this pack grants no rights to them.
 - No secrets, credentials, private URLs or project-specific rules are included.
 

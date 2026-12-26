@@ -11,6 +11,13 @@ Additional catalog sources collected from their original repositories:
   MIT License, Copyright (c) 2024 Next Level Builder.
 - 3dviz-pro-max — https://github.com/viettranx/3dviz-pro-max —
   MIT License, Copyright (c) 2026 Viettranx.
-Both MIT licenses permit use, copying, modification and redistribution provided
+These MIT licenses permit use, copying, modification and redistribution provided
 the copyright notice and permission notice are included in all copies or
 substantial portions.
+- open-seo (OpenSEO) — https://github.com/every-app/open-seo —
+  MIT License, Copyright (c) 2026 Ben Senescu. Full SEO app/MCP/agent-skills
+  repository; catalog entry only, no text or code copied into this pack.
+  The native `open_seo_research_workflows` skill is original text inspired
+  by its public workflow list. Using the app itself requires installing or
+  self-hosting from the original source and a DataForSEO API key
+  (pay-as-you-go) or the hosted plan; keys stay in secure storage.
