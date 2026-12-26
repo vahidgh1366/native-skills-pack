@@ -1,0 +1,5 @@
+name: product_image_pipeline
+title: "Product Image Pipeline"
+description: "Run a product-photo pipeline: lossless masters, format matrix, fixed output standard, EXIF/GPS stripping, alt text and filenames, non-destructive batches and 100% visual QC."
+category: "Photo / Design"
+include_in_prompt: true

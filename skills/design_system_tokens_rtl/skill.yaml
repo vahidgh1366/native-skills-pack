@@ -1,0 +1,5 @@
+name: design_system_tokens_rtl
+title: "Design System Tokens for RTL"
+description: "Govern UI with semantic design tokens across site, app and panels: single source of truth, RTL logical properties, Persian type roles, component states and adoption over completeness."
+category: "Design"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: api_integration_resilience
+title: "API Integration Resilience"
+description: "Build resilient API clients and webhook receivers: timeouts, jittered retries, idempotency, signature verification, rate-limit budgeting and redacted logging for payment, messaging and pricing APIs."
+category: "Programming"
+include_in_prompt: true

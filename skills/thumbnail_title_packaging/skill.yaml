@@ -1,0 +1,5 @@
+name: thumbnail_title_packaging
+title: "Thumbnail + Title Packaging"
+description: "Package video thumbnail and title as one unit: three-element composition, no verbatim repeat, 120px mobile readability, honest curiosity and approval-gated A/B swaps judged on CTR and watch time."
+category: "Video / Design"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: skill_curation_safety
+title: "Skill Curation Safety"
+description: "Import third-party agent skills safely: read-only acquisition, full-text review, license and original-source audit, scan for credential harvesting, exfiltration and destructive instructions, dedupe and audit log."
+category: "Programming / Automation"
+include_in_prompt: true

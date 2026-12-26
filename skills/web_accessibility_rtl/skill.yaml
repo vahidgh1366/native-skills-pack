@@ -1,0 +1,5 @@
+name: web_accessibility_rtl
+title: "Web Accessibility for RTL"
+description: "Implement WCAG 2.2 AA on Persian RTL sites and apps: semantic HTML, keyboard/focus order in RTL, contrast on glass surfaces, reduced motion, lang/dir checks and a manual test matrix."
+category: "Design"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: php_sqlite_panel_engineering
+title: "PHP + SQLite Panel Engineering"
+description: "Engineer plain-PHP panels and bots on SQLite: strict domain logic, constraints as rules, money as integer minor units, expand-then-contract migrations, WAL and backup discipline."
+category: "Programming"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: typescript_strict_contracts
+title: "TypeScript Strict Contracts"
+description: "Use strict TypeScript as a contract system: strict tsconfig ratchet, discriminated-union state modeling, unknown-plus-boundary parsing, branded IDs and exhaustive checks."
+category: "Programming"
+include_in_prompt: true

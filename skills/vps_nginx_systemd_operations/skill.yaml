@@ -1,0 +1,5 @@
+name: vps_nginx_systemd_operations
+title: "VPS Nginx + systemd Operations"
+description: "Operate always-on VPS services: nginx reverse-proxy/TLS/cache/rate-limit patterns, systemd units with restart limits and sandboxing, journal caps and safe reload discipline."
+category: "Networking / Operations"
+include_in_prompt: true

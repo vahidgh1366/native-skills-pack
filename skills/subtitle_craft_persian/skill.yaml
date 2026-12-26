@@ -1,0 +1,5 @@
+name: subtitle_craft_persian
+title: "Subtitle Craft for Persian Video"
+description: "Craft Persian subtitles and captions: cue timing and line limits, phrase-boundary breaks, ZWNJ-aware wrapping, sidecar-first delivery and phone-size readability QC."
+category: "Video / Motion"
+include_in_prompt: true

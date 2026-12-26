@@ -1,0 +1,5 @@
+name: pwa_service_worker_commerce
+title: "PWA Service Worker for Commerce"
+description: "Run a commerce PWA service worker safely: versioned caches per resource type, update prompt instead of forced takeover, and a hard never-cache list for cart, checkout, price and stock."
+category: "Programming / Design"
+include_in_prompt: true

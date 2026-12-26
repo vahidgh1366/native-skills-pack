@@ -1,0 +1,5 @@
+name: scheduled_approval_gate_generic
+title: "Scheduled Approval Gate"
+description: "Run scheduled agent work behind approval gates: one-time vs recurring authorisation, dry-run previews, idempotency locks, quiet hours and a full audit report; never auto-publish, pay, delete or post."
+category: "Programming / Automation"
+include_in_prompt: true

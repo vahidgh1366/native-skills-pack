@@ -1,0 +1,5 @@
+name: cloudflare_site_operations
+title: "Cloudflare Site Operations"
+description: "Operate Cloudflare per-site, not by blanket rule: proxy on/off decisions, cache purge strategy, WAF simulate-tune-enforce, Full (strict) TLS and bot rules that keep crawlers and monitors working."
+category: "Networking / Operations"
+include_in_prompt: true

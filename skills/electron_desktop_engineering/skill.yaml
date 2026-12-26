@@ -1,0 +1,5 @@
+name: electron_desktop_engineering
+title: "Electron Desktop Engineering"
+description: "Build secure Electron apps: main/renderer/preload separation, typed minimal IPC validated in main, sandboxed renderer, safeStorage secrets, signed updates and installed-artifact testing."
+category: "Programming"
+include_in_prompt: true

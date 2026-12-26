@@ -1,0 +1,5 @@
+name: checkout_reuse_verification
+title: "Checkout Reuse Verification"
+description: "Verify a payment link or checkout is truly reusable by a second buyer: provider product shape, reuse/expiry/currency from docs and dashboard, hidden until proven, small real purchase test only with approval."
+category: "Programming / Commerce"
+include_in_prompt: true

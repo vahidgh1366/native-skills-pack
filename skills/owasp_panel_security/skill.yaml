@@ -1,0 +1,5 @@
+name: owasp_panel_security
+title: "OWASP Panel Security"
+description: "Review panels, bots and plugins against OWASP ASVS: classify, threat-model, verify IDOR, injection, session, logging and deny-by-default authorization before release."
+category: "Programming / Security"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: gsc_performance_report_generic
+title: "Search Console Performance Report"
+description: "Produce evidence-based Search Console reports: exact periods, cannibalisation, indexation, Core Web Vitals field data and prioritised actions without invented volume or unapproved changes."
+category: "Design / Content"
+include_in_prompt: true

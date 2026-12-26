@@ -1,0 +1,5 @@
+name: aeo_geo_content
+title: "AEO / GEO Content"
+description: "Write content answer engines can cite: answer-first headings, definition blocks, comparison tables, freshness dates and a prompt-citation benchmark, without thin FAQ spam or fake schema."
+category: "Design / Content"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: kotlin_compose_android
+title: "Kotlin + Compose Android"
+description: "Write Kotlin/Compose Android with null-safety discipline, sealed UI states, structured coroutines, and recomposition performance profiling for lag-free tabs and lists."
+category: "Programming"
+include_in_prompt: true
