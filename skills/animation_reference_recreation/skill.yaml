@@ -1,0 +1,5 @@
+name: animation_reference_recreation
+title: "Animation Reference Recreation"
+description: "Analyze a reference animation from Instagram, Pinterest or any site and recreate its motion language (timing, easing, stagger, technique) as original GSAP/CSS/SVG/Remotion code for web and motion graphics, without copying assets or artwork."
+category: "Video / Motion"
+include_in_prompt: true

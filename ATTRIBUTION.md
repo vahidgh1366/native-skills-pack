@@ -21,3 +21,9 @@ substantial portions.
   by its public workflow list. Using the app itself requires installing or
   self-hosting from the original source and a DataForSEO API key
   (pay-as-you-go) or the hosted plan; keys stay in secure storage.
+- reanimate — https://github.com/reanimate/reanimate — Unlicense (public
+  domain). Haskell library for programmatic SVG/math animations; catalog entry
+  only, no text or code copied. It is not an agent skill and cannot copy or
+  extract animations from Instagram, Pinterest or other sites. The native
+  `animation_reference_recreation` skill is original text describing an
+  honest reference-analysis and re-implementation workflow.
