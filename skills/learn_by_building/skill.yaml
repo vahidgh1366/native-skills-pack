@@ -1,0 +1,5 @@
+name: learn_by_building
+title: "Learn by Building"
+description: "Learn programming by recreating small systems and finishing tiered projects: pick a build that matches current level, spec first, build in slices, test, then explain what was learned. For Python/PHP learning paths."
+category: "Programming / Learning"
+include_in_prompt: true

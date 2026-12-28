@@ -1,6 +1,6 @@
 # Native Skills Pack — Programming, Design, Photo, Video, Motion, Networking
 
-A curated pack of **22 original native agent skills**, written from scratch for this
+A curated pack of **26 original native agent skills**, written from scratch for this
 pack. Topics were selected by auditing the community catalog
 [awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills)
 (907 original skills, MIT) plus a local collection of design/motion/photo/video and
@@ -37,6 +37,10 @@ where the source material had none.
 | `gsc_performance_report_generic` | Design / Content | Produce evidence-based Search Console reports: exact periods, cannibalisation, indexation, Core Web Vitals field data and prioritised actions without invented volume or unapproved changes. | [gsc-performance-report](https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/gsc-performance-report) |
 | `open_seo_research_workflows` | Design / Content | Run evidence-based SEO research workflows — keyword research and clustering, competitor and backlink analysis, site audits, rank tracking and AI-visibility checks — with sourced data, cost awareness and no invented volume. | [OpenSEO](https://github.com/every-app/open-seo) (MIT, Copyright (c) 2026 Ben Senescu) |
 | `scheduled_approval_gate_generic` | Programming / Automation | Run scheduled agent work behind approval gates: one-time vs recurring authorisation, dry-run previews, idempotency locks, quiet hours and a full audit report; never auto-publish, pay, delete or post. | [scheduled-approval-gate](https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/scheduled-approval-gate) |
+| `learn_by_building` | Programming / Learning | Learn programming by recreating small systems and finishing tiered projects: spec first, build in slices, test, explain. | Topic inspired by [build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) (no license file found — catalog/topic only, nothing copied) + [project-based-learning](https://github.com/practical-tutorials/project-based-learning) (MIT) |
+| `free_api_discovery_evaluation` | Programming | Find and evaluate free public APIs: auth, rate limits, terms, freshness, Iran accessibility, exit plan; keys never in chat. | Topic inspired by [public-apis](https://github.com/public-apis/public-apis) (MIT list; each listed API keeps its own terms) |
+| `llm_app_patterns` | Programming / AI | LLM features with grounded retrieval, structured outputs, tool boundaries, evals, cost and fallback; draft-then-approve. | Topic inspired by [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) (Apache-2.0; no app code copied) |
+| `app_idea_scoping` | Programming / Product | Turn an idea into buildable scope: user stories, tiered MVP, data model, surfaces, risks, kill/continue test. | Topic inspired by [app-ideas](https://github.com/florinpop17/app-ideas) (MIT) |
 
 ## Install
 

@@ -1,0 +1,5 @@
+name: app_idea_scoping
+title: "App Idea Scoping"
+description: "Turn an app idea into a buildable scope: user stories, tiered MVP, data model, surfaces, risks and a kill/continue test before writing code; for panels, bots, store features and side projects."
+category: "Programming / Product"
+include_in_prompt: true

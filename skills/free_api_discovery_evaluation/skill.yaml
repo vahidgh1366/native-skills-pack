@@ -1,0 +1,5 @@
+name: free_api_discovery_evaluation
+title: "Free API Discovery and Evaluation"
+description: "Find and evaluate free public APIs for store, panel, bot and trading features: verify auth model, rate limits, terms, data freshness and Iran accessibility before building on one; keys never in chat."
+category: "Programming"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: llm_app_patterns
+title: "LLM App Patterns"
+description: "Design LLM features for panels, bots and stores with original patterns: grounded retrieval, structured outputs, tool-use boundaries, evals, cost and fallback; no copied app code, keys server-side only."
+category: "Programming / AI"
+include_in_prompt: true
